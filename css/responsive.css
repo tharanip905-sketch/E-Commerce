@@ -1,0 +1,294 @@
+/* ==========================================================================
+   SHOPORA — Responsive Breakpoints
+   Desktop (4-col) | Tablet (2-col) | Mobile (2-col)
+   ========================================================================== */
+
+/* Laptop / Medium Screens (<= 1160px) */
+@media (max-width: 1160px) {
+  .featured-grid,
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px 16px;
+  }
+
+  .category-editorial-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero-floating-stamp {
+    left: -14px;
+    width: 108px;
+    height: 108px;
+  }
+
+  .hero-overlap-note {
+    right: 0;
+  }
+}
+
+/* Tablet (<= 960px): 2-Column Product Grid */
+@media (max-width: 960px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .hero-grid,
+  .story-grid,
+  .newsletter-inner,
+  .quick-view-grid,
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    max-width: 540px;
+    margin: 12px auto 0;
+  }
+
+  .section-header-asymmetric {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .featured-grid,
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+  }
+
+  .category-editorial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .qv-media {
+    min-height: 340px;
+    max-height: 420px;
+  }
+}
+
+/* Mobile (<= 640px): 2-Column Compact Product Grid */
+@media (max-width: 640px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .editorial-strip {
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 12px;
+  }
+
+  .strip-dot {
+    display: none;
+  }
+
+  .brand-wordmark {
+    font-size: 1.32rem;
+    letter-spacing: 0.16em;
+  }
+
+  .hero-vertical-line {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: clamp(2.65rem, 12vw, 3.6rem);
+  }
+
+  .hero-actions {
+    gap: 16px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-floating-stamp {
+    top: 14px;
+    left: 12px;
+    width: 94px;
+    height: 94px;
+  }
+
+  .hero-overlap-note {
+    position: relative;
+    right: auto;
+    max-width: 100%;
+    margin-top: -24px;
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  /* 2-column mobile product grids as required */
+  .featured-grid,
+  .product-grid,
+  .category-editorial-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 12px;
+  }
+
+  .footer-grid,
+  .story-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  /* Compact editorial card layout for crisp 2-column mobile presentation */
+  .product-info {
+    padding: 12px 12px 14px;
+    gap: 6px;
+  }
+
+  .product-name {
+    font-size: 1.05rem;
+    line-height: 1.22;
+  }
+
+  .product-category-tag {
+    font-size: 0.56rem;
+    letter-spacing: 0.14em;
+  }
+
+  .product-rating {
+    font-size: 0.72rem;
+  }
+
+  .product-card-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding-top: 8px;
+  }
+
+  .card-actions-group {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .card-qv-inline {
+    padding: 8px 8px;
+    font-size: 0.62rem;
+  }
+
+  .add-to-cart-btn {
+    flex: 1;
+    padding: 8px 8px;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+
+  .wishlist-card-btn {
+    top: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .product-badge {
+    top: 8px;
+    left: 8px;
+    font-size: 0.54rem;
+    padding: 4px 7px;
+  }
+
+  .featured-index {
+    top: 8px;
+    left: 8px;
+    font-size: 0.78rem;
+    padding: 3px 7px;
+  }
+
+  .featured-index + .product-badge {
+    top: 38px;
+  }
+
+  /* Keep Quick View overlay hidden on small 2-col mobile since inline View button is visible */
+  .product-overlay-actions {
+    display: none;
+  }
+
+  .filter-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .category-filters {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .filter-pill {
+    white-space: nowrap;
+    flex: 0 0 auto;
+    padding: 8px 14px;
+    font-size: 0.68rem;
+  }
+
+  .toolbar-right-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sort-box {
+    justify-content: space-between;
+  }
+
+  .search-box {
+    min-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .story-media {
+    padding-left: 16px;
+  }
+
+  .story-caption-tag {
+    right: 8px;
+    bottom: 12px;
+  }
+
+  .newsletter-input-group {
+    flex-direction: column;
+  }
+
+  .newsletter-input-group .btn {
+    width: 100%;
+  }
+
+  .checkout-dialog,
+  .info-dialog {
+    padding: 24px 18px;
+  }
+
+  .qv-body {
+    padding: 24px 20px 28px;
+  }
+
+  .qv-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .checkout-actions {
+    flex-direction: column-reverse;
+  }
+
+  .toast-container {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}
